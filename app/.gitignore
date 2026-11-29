@@ -3,3 +3,4 @@
 *.apk
 *.aab
 local.properties
+.idea/
