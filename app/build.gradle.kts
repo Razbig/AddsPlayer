@@ -18,7 +18,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = 1
-        versionName = "0.136"
+        versionName = "0.100"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // Зчитування local.properties
