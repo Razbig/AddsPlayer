@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AddsPlayer</string>
+    <string name="brand_kopiyka">КОПІЙКА</string>
+    <string name="settings_panel_subtitle">Панель налаштувань</string>
+    <string name="ukrainian_language">Українська мова</string>
+    <string name="support_icon_desc">Підтримка</string>
+    <string name="btn_for_assistant">Для асистента</string>
+    <string name="btn_exit">Вийти</string>
+    <string name="exit_icon_desc">Вийти</string>
+    <string name="device_settings_title">НАЛАШТУВАННЯ ПРИСТРОЮ</string>
+    <string name="store_number_label">Магазин №:</string>
+    <string name="playlist_type_label">Тип плейлиста:</string>
+    <string name="hint_enter_number">Введіть номер</string>
+    <string name="btn_check_updates">ПЕРЕВІРИТИ ОНОВЛЕННЯ</string>
+    <string name="btn_save_data">ЗБЕРЕГТИ ДАНІ</string>
+</resources>
